@@ -3,6 +3,7 @@
 
 
 Open "GetReadyToWork.py" file and just change "AppsToExecute" array to put there the paths to apps you want
+
 On windows, choose from : %ProgramData%\Microsoft\Windows\Start Menu\Programs
 
 
@@ -16,7 +17,9 @@ Follow instructions below:
 ### 1) Requirements
 
 You'll need either cx_Freeze (and idna) or pyinstaller
+
 If you do not have any of them installed on your machine, just chose one and refer to the "Using" part below.
+
 Or just install requirements
 
 #### (A)---------->Using cx_Freeze and idna:
@@ -34,10 +37,13 @@ pip install cx_Freeze
 pip install idna
 
 You will also need to install patchelf to generate the executable:
+
 To install patchelf in **debian/ubuntu**:
 sudo apt-get install patchelf
+
 To install patchelf in **fedora**:
 dnf install patchelf
+
 doc: https://cx-freeze.readthedocs.io/en/latest/installation.html
 
 ##### MacOS:
@@ -46,6 +52,7 @@ Not researched yet
 
 
 #### (B)---------->Using pyinstaller :
+
 open a cmd and type:
 pip install -U pyinstaller
 
@@ -55,9 +62,11 @@ pip install -U pyinstaller
 From a cmd in the GetReadyToWork foler, simply type
 
 ####(A)---------->Using cx_Freeze and idna:
+
 python setup.py build
 Your bundled application should now be available in the "build" folder.
 
 ####(B)---------->Using pyinstaller 
+
 pyinstaller GetReadyToWork.py
 Your bundled application should now be available in the "dist" folder.
