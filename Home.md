@@ -22,7 +22,7 @@ If you do not have any of them installed on your machine, just chose one and ref
 
 Or just install requirements
 
-#### (A)---------->Using cx_Freeze and idna:
+#### (A) Using cx_Freeze and idna:
 
 ##### Windows:
 
@@ -51,7 +51,7 @@ doc: https://cx-freeze.readthedocs.io/en/latest/installation.html
 Not researched yet
 
 
-#### (B)---------->Using pyinstaller :
+#### (B)Using pyinstaller :
 
 open a cmd and type:
 
